@@ -1,0 +1,30 @@
+[
+  {
+    "example_id": "conv_001",
+    "conversation": "Customer: How do I reset my password? I've been locked out for an hour.",
+    "candidate_response": "I'm sorry to hear you're locked out. You can reset your password by clicking 'Forgot Password' on the login page, entering your email, and following the reset link sent to you. Let me know if you don't receive the email within a few minutes.",
+    "human_score": 5,
+    "rubric_notes": "Clear, empathetic, actionable, offers follow-up"
+  },
+  {
+    "example_id": "conv_002",
+    "conversation": "Customer: My order #4471 hasn't arrived and it's been 2 weeks.",
+    "candidate_response": "idk check the tracking page",
+    "human_score": 1,
+    "rubric_notes": "Dismissive, no empathy, unhelpful"
+  },
+  {
+    "example_id": "conv_003",
+    "conversation": "Customer: Can I get a refund for a damaged item?",
+    "candidate_response": "Yes, we offer refunds for damaged items within 30 days of purchase. Please provide your order number and a photo of the damage, and I'll process the refund for you.",
+    "human_score": 5,
+    "rubric_notes": "Clear policy, specific next steps"
+  },
+  {
+    "example_id": "conv_004",
+    "conversation": "Customer: I'm having trouble updating my billing address.",
+    "candidate_response": "You should be able to update it in account settings.",
+    "human_score": 3,
+    "rubric_notes": "Correct but vague, no specific navigation steps"
+  }
+]
